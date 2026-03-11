@@ -1,0 +1,25 @@
+.tkg-header {
+    width: 100%;
+    height: 70px;
+    padding: 0 10px;
+    background: var(--app-blue);
+    display: flex;
+    justify-content: space-between;
+}
+
+.tkg-header .header-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tkg-header .header-title {
+    color: white;
+    font-size: 32px;
+}
+
+.tkg-header .version {
+    display: flex;
+    align-items: center;
+    color: steelblue;
+}

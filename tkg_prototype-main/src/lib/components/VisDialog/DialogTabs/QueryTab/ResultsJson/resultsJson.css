@@ -1,0 +1,44 @@
+.data-table {
+    width: 100%;
+    height: 200px;
+    background-color: white;
+    border-radius: 5px;
+    overflow: auto;
+}
+
+.json-table {
+    border-spacing: 0;
+}
+
+.json-table td {
+    vertical-align: top;
+}
+
+.json-table thead tr th {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid lightgray;
+}
+
+.json-table thead tr th:not(:last-child) {
+    border-right: 1px solid lightgray;
+}
+
+.json-table-cell {
+    margin: 0;
+}
+
+.data-stats,
+.data-stat {
+    display: flex;
+}
+
+.data-stats {
+    gap: 8px;
+}
+
+.data-stat {
+    gap: 4px;
+}

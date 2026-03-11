@@ -1,0 +1,6 @@
+.hierarchy-visualization,
+.hierarchy-graph {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

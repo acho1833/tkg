@@ -1,0 +1,27 @@
+.mixed-feature-selects .selects-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.mixed-feature-selects .add-button {
+    width: 28px;
+}
+
+.mixed-feature-select {
+    display: flex;
+    gap: 10px;
+}
+
+.mixed-feature-select .delete-button {
+    height: 24px;
+}
+
+.mixed-feature-select .temporal-granularity-select {
+    margin-left: 0;
+}
+
+.mixed-feature-select .temporal-granularity-select .option-label {
+    width: unset;
+    white-space: nowrap;
+}

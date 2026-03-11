@@ -1,0 +1,36 @@
+foreignObject.tooltip {
+    pointer-events: none;
+}
+
+.tooltip .parent > div {
+    border: 1px solid black;
+    border-radius: 3px;
+    background-color: rgb(255, 255, 255, 0.9);
+    cursor: pointer;
+    font-size: 0.85em;
+    display: inline-block;
+    padding: 3px;
+    pointer-events: auto;
+}
+
+.tooltip div.parent {
+    /* border: 1px solid black; */
+    display: flex;
+}
+
+.tooltip div.parent {
+    align-items: start;
+    justify-content: left;
+}
+
+.tooltip.right div.parent {
+    justify-content: right;
+}
+
+.tooltip.bottom div.parent {
+    align-items: end;
+}
+
+.tooltip .body {
+    font-size: 0.65em;
+}

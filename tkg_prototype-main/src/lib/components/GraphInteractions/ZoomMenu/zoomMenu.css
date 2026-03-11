@@ -1,0 +1,50 @@
+:root {
+    --button-dimension: 22px;
+    --expand-dimension: 18px;
+    --maximize-dimension: 9px;
+    --expand-padding: 1px;
+    --maximize-padding: 5.5px;
+}
+
+.zoom-menu {
+    display: none;
+    gap: 10px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 5;
+}
+
+.zoom-menu.show {
+    display: flex;
+}
+
+.zoom-menu .reset-button {
+    position: relative;
+}
+
+.zoom-menu .expand-icon,
+.zoom-menu .maximize-icon {
+    position: absolute;
+}
+
+.zoom-menu .expand-icon {
+    top: var(--expand-padding);
+    left: var(--expand-padding);
+    z-index: 10;
+    height: var(--expand-dimension);
+    width: var(--expand-dimension);
+}
+
+.zoom-menu .maximize-icon {
+    top: var(--maximize-padding);
+    left: var(--maximize-padding);
+    z-index: 11;
+    height: var(--maximize-dimension);
+    width: var(--maximize-dimension);
+}
+
+.hints-popover-target:focus,
+.hints:focus {
+    outline: none;
+}

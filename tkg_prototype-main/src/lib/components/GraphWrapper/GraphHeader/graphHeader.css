@@ -1,0 +1,41 @@
+.graph-header {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+    position: relative;
+}
+
+.graph-header .graph-name {
+    font-size: 16px;
+    min-width: 100px;
+}
+
+.graph-header .header-content {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+}
+
+.graph-name input {
+    text-align: center;
+    font-size: 20px;
+}
+
+.graph-name:not(.showConfig) input:not(:focus):not(:hover) {
+    box-shadow: none;
+    background: transparent;
+}
+
+.graph-header .actions {
+    display: flex;
+    position: absolute;
+    right: 0;
+}
+
+.graph-header .left-actions {
+    display: flex;
+    position: absolute;
+    left: 0;
+}

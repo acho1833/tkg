@@ -1,0 +1,12 @@
+.slider-select {
+    width: 300px;
+}
+
+.single-number-select,
+.range-number-select {
+    width: 200px;
+}
+
+.comparison-select .bp5-slider-label {
+    white-space: nowrap;
+}

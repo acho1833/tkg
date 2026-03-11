@@ -1,0 +1,10 @@
+.nonlinear-axis text {
+    font-size: 10px;
+    alignment-baseline: before-edge;
+    text-anchor: middle;
+}
+
+.nonlinear-axis line {
+    stroke: black;
+    stroke-width: 1px;
+}

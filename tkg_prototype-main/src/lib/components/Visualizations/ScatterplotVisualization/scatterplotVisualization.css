@@ -1,0 +1,4 @@
+.scatterplot-component.lines .scatterlayer .points,
+.scatterplot-component.lines .legend .legendpoints {
+    display: none;
+}

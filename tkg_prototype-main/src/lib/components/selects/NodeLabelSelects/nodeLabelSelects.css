@@ -1,0 +1,35 @@
+.selects {
+    display: flex;
+    gap: 10px;
+}
+
+.selects .selects-list {
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+.node-label-selects {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.node-label-selects > .visualization-option,
+.node-label-selects .select-by-node .visualization-option {
+    flex-direction: column;
+}
+
+.node-label-selects .select-by-node {
+    display: flex;
+    gap: 10px;
+}
+
+.node-label-selects .selects {
+    margin-left: 20px;
+}
+
+.node-label-selects .select-label {
+    width: 160px;
+}

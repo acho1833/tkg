@@ -1,0 +1,21 @@
+.schema {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    word-wrap: break-word;
+}
+
+.schema-label {
+    font-weight: bold;
+}
+
+.schema-panel button.bp5-button {
+    background-color: transparent;
+    color: white;
+}
+
+.schema-panel button.bp5-button:hover {
+    background-color: #6d809d;
+}

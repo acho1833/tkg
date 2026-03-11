@@ -1,0 +1,20 @@
+.query-tab {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.query-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.query-section-placeholder {
+    color: var(--background-gray);
+    padding-left: 10px;
+}
+
+.query-section-title {
+    margin-bottom: 10px;
+}

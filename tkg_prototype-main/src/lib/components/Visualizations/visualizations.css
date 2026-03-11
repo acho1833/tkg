@@ -1,0 +1,10 @@
+.heatmap-scatterplot .scatterpts,
+.heatmap-scatterplot .trace.scatter .point,
+.heatmap-scatterplot .hovertext > path,
+.scatterplot .legendpoints > path,
+.scatterplot .legendlines > path,
+.scatterplot .trace.scatter .point,
+.scatterplot .trace.scatter .lines > path,
+.scatterplot .hovertext > path {
+    opacity: 0.7 !important;
+}

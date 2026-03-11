@@ -1,0 +1,19 @@
+.options-menu button.bp5-button {
+    background-color: transparent;
+    color: white;
+}
+
+.options-menu button.bp5-button:hover {
+    background-color: #6d809d;
+}
+
+.options-menu-item-container .option-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.options-menu-popover .bp5-menu {
+    min-width: unset;
+}

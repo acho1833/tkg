@@ -1,0 +1,94 @@
+@import '../styles/colors.css';
+@import '../styles/variables.css';
+@import '~@blueprintjs/datetime2/lib/css/blueprint-datetime2.css';
+@import '~@blueprintjs/datetime/lib/css/blueprint-datetime.css';
+
+.tkg-prototype {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100vw;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--background-gray);
+}
+
+html {
+    overflow: hidden;
+}
+
+.app {
+    display: flex;
+    flex-direction: column;
+}
+
+.side-panels {
+    display: flex;
+    gap: 8px;
+}
+
+.graphs-container {
+    display: flex;
+    gap: 10px;
+}
+
+.graph-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 20px 0 10px 0;
+}
+
+.orthogonal-graph {
+    display: flex;
+    flex-direction: column;
+}
+
+.graph-wrapper .orthogonal-graph,
+.graph-wrapper .node-link-graph {
+    width: var(--card-width);
+    height: var(--card-height);
+}
+
+.graph-wrapper .hypergraph-component {
+    width: calc(var(--card-width) * 2 + var(--layout-gap));
+    height: var(--card-height);
+}
+
+.action-button.bp5-button {
+    box-shadow: none;
+    color: var(--link-blue);
+    background-color: transparent;
+}
+
+.action-button.warn {
+    color: var(--danger-red);
+}
+
+.action-button:focus {
+    outline: none;
+}
+
+.error {
+    color: rgb(155, 45, 45);
+}
+
+.tkg-button {
+    background-color: var(--app-blue);
+    border-radius: 5px;
+    padding: 3px 6px 3px 6px;
+    color: white;
+    display: flex;
+    gap: 10px;
+    cursor: pointer;
+    white-space: nowrap;
+    height: 25.5px;
+}
+
+.tkg-button.disabled {
+    background-color: var(--background-gray);
+    cursor: no-drop;
+}
+
+.file-import-input {
+    display: none;
+}

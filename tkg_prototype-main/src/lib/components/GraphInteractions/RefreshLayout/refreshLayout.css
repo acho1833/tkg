@@ -1,0 +1,11 @@
+.refresh-layout {
+    display: none;
+    position: absolute;
+    z-index: 11;
+    top: 10px;
+    left: 10px;
+}
+
+.refresh-layout.show {
+    display: flex;
+}

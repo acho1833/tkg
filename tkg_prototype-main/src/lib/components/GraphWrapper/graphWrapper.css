@@ -1,0 +1,88 @@
+.graph-wrapper {
+    border-radius: 4px;
+    padding: 10px;
+    background-color: var(--modal-background);
+    height: 100%;
+    width: 100%;
+}
+
+.graph-wrapper.maximized {
+    top: 0;
+    left: 0;
+    z-index: 1;
+    position: absolute;
+    width: calc(100vw - 20px);
+    height: calc(100vh - 90px);
+}
+
+.graph-contents {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+}
+
+.vis-preview {
+    position: relative;
+}
+
+.graph-preview,
+.vis-preview .graphs-panel .hypergraph-component .preview-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.preview-container {
+    border-radius: 5px;
+    border: 20px solid #bdbdbd;
+    margin-left: 20px;
+    margin-top: 20px;
+    display: inline-flex;
+    flex-direction: column;
+    min-width: 440px;
+    min-height: 400px;
+}
+
+.preview-container.loaded {
+    background: white;
+}
+
+.vis-preview .graphs-panel .hierarchy-graph .main-svg {
+    background: transparent !important;
+}
+
+.preview-placeholder {
+    width: 400px;
+    height: 300px;
+}
+
+.vis-preview .preview-overlay {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.graph-wrapper.maximized .plotly-base-chart,
+.graph-wrapper.maximized .heatmap-scatterplot,
+.graph-wrapper.maximized .js-plotly-plot,
+.graph-wrapper.maximized .plot-container,
+.graph-wrapper.maximized .svg-container {
+    height: 100%;
+    width: 100%;
+}
+
+.graph-wrapper.maximized .graph-contents {
+    height: calc(100% - 40px);
+}
+
+.graph-wrapper.maximized .wrapper-inner {
+    height: 100%;
+}
+
+.graph-wrapper.maximized .pan-and-zoom {
+    max-width: unset !important;
+    max-height: unset !important;
+    height: 100%;
+}

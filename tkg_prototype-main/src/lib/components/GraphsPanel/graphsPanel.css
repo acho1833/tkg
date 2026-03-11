@@ -1,0 +1,32 @@
+.graphs-panel {
+    display: flex;
+    gap: var(--layout-gap);
+    flex-wrap: wrap;
+    overflow: auto;
+}
+
+.graphs-panel .no-graphs {
+    height: 80vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--layout-gap);
+}
+
+.graphs-panel .no-graphs .start-message {
+    font-size: 20px;
+    text-align: center;
+    color: black;
+}
+
+.graphs-panel .no-graphs .start-button button {
+    border-radius: 8px;
+    padding: 0 20px;
+}
+
+.graphs-panel .no-graphs .start-button-text {
+    font-size: 16px;
+    font-weight: bold;
+}

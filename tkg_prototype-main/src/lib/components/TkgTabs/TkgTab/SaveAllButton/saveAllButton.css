@@ -1,0 +1,16 @@
+.save-progress {
+    display: grid;
+    gap: 10px;
+    padding: 15px;
+}
+
+.save-progress-bar {
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.save-progress-bar.bp5-progress-bar {
+    border-radius: 6px;
+    height: 10px;
+}

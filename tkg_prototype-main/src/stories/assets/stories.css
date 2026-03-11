@@ -1,0 +1,153 @@
+@import '~@blueprintjs/core/lib/css/blueprint.css';
+
+[data-zoom-on-wheel] > .orthogonal:first-child {
+    width: calc(100% - 10px);
+}
+
+.graph-container {
+    display: flex;
+    flex-direction: column;
+    width: 800px;
+    height: 450px;
+}
+
+.node-link .links {
+    stroke: darkgray;
+    stroke-width: 2px;
+}
+
+.node-link .nodes circle {
+    cursor: pointer;
+    stroke: white;
+    stroke-width: 2px;
+}
+
+.node-link .nodes text {
+    alignment-baseline: middle;
+    text-anchor: middle;
+    fill: white;
+}
+
+.bp5-datepicker .rdp-day {
+    border-radius: 0;
+}
+
+.bp5-datepicker .bp5-button {
+    position: relative;
+}
+
+.gray-background .rdp-tbody {
+    background-color: #b0b0b0;
+}
+
+.bp5-datepicker .gray-background .rdp-day.rdp-day_disabled {
+    color: white;
+}
+
+.combined,
+.juxtaposed {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.juxtaposed {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.juxtaposed.horizontal {
+    flex-direction: row;
+}
+
+.juxtaposed:not(.horizontal) .individual-component {
+    display: inline-flex;
+}
+
+.combined .graph-container,
+.juxtaposed .graph-container,
+.combined .plotly-component .plot-container,
+.juxtaposed .plotly-component .plot-container {
+    height: unset;
+    border: 1px solid black;
+    box-sizing: content-box;
+}
+
+.individual-label {
+    width: 100%;
+    text-align: center;
+}
+
+.combined .hierarchy-graph,
+.juxtaposed .hierarchy-graph {
+    display: unset;
+}
+
+.results-json .data-table {
+    height: 80vh;
+}
+
+.toggle-button {
+    border: 1px solid gray;
+    border-radius: 4px;
+}
+
+.toggle-button.black {
+    background-color: rgb(39, 38, 38);
+    color: white;
+}
+
+.toggle-button.white {
+    background-color: white;
+    color: black;
+}
+
+.toggle-button.gray {
+    background-color: #cccccc;
+    color: black;
+}
+
+.toggle-button.active {
+    border-color: blue;
+}
+
+.fgbg-radios > div {
+    display: flex;
+    gap: 20px;
+}
+
+.fgbg-radios .bp5-control input:focus ~ .bp5-control-indicator,
+.fgbg-radios input:focus {
+    outline: none;
+}
+
+.fgbg-story .groups-list {
+    display: flex;
+    gap: 20px;
+}
+
+.fgbg-story {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.toggle-options {
+    display: flex;
+    gap: 10px;
+}
+
+.toggle-options button {
+    cursor: pointer;
+}
+
+.toggle-options button:focus {
+    outline: none;
+}
+
+.combined.opacity
+    .timeline-component
+    .scatterlayer
+    .trace.scatter
+    .lines
+    path.js-line {
+}

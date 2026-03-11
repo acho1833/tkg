@@ -1,0 +1,5 @@
+.outer-filter-comp-row {
+    display: inline-flex;
+    gap: 7px;
+    flex-wrap: wrap;
+}

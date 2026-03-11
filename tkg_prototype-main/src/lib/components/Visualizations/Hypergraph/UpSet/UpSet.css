@@ -1,0 +1,97 @@
+.hypergraph-upset rect.background {
+    stroke: black;
+    fill: white;
+}
+
+.hypergraph-upset .edges > g {
+    cursor: pointer;
+}
+
+.hypergraph-upset .edges circle {
+    stroke: none;
+}
+
+.hypergraph-upset .edges rect.extent {
+    fill: rgb(185, 185, 185);
+    stroke-width: 0px;
+}
+
+.hypergraph-upset .edges .granularity rect {
+    fill: rgb(241, 241, 241);
+    stroke: rgb(241, 241, 241);
+    stroke-width: 1px;
+    pointer-events: none;
+}
+
+.hypergraph-upset .edges .granularity text {
+    font-size: 8px;
+}
+
+.hypergraph-upset .edges .granularity.odd rect {
+    opacity: 0;
+}
+
+.hypergraph-upset .edges g.tooltip > rect,
+.hypergraph-upset .edges g:hover > rect {
+    stroke-width: 1px;
+}
+
+.hypergraph-upset .edges.selected > g:not(.selected) {
+    opacity: 0.25;
+}
+
+.hypergraph-upset .nodes g:hover {
+    cursor: pointer;
+}
+
+.hypergraph-upset .nodes rect {
+    fill-opacity: 0;
+}
+
+.hypergraph-upset .nodes line.underline {
+    stroke-width: 1.5px;
+    stroke-dasharray: 2, 2;
+}
+
+.hypergraph-upset .nodes text {
+    text-anchor: end;
+    alignment-baseline: middle;
+}
+
+.hypergraph-upset .nodes :hover > text {
+    font-weight: bold;
+}
+
+.hypergraph-upset .nodes.selected > g:not(.selected) {
+    opacity: 0.25;
+}
+
+.hypergraph-upset .nodes :hover > rect {
+    stroke: darkgray;
+}
+
+.hypergraph-upset div.edge-labels {
+    position: relative;
+}
+
+.hypergraph-upset .edge-labels div.tooltip {
+    padding: 2px;
+    position: absolute;
+    background-color: rgba(255, 255, 255, 0.75);
+    border-radius: 4px;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.hypergraph-upset .edge-labels .tooltip table thead {
+    text-align: left;
+}
+
+.hypergraph-upset .edge-labels .tooltip table tbody {
+    font-size: 8px;
+    vertical-align: top;
+}
+
+.hypergraph-upset .edge-labels .tooltip pre {
+    margin-top: 0px;
+}

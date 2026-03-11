@@ -1,0 +1,11 @@
+include tkg_dash_prototype/tkg_dash_prototype.min.js
+include tkg_dash_prototype/tkg_dash_prototype.min.js.map
+include tkg_dash_prototype/async-*.js
+include tkg_dash_prototype/async-*.js.map
+include tkg_dash_prototype/*-shared.js
+include tkg_dash_prototype/*-shared.js.map
+include tkg_dash_prototype/metadata.json
+include tkg_dash_prototype/package-info.json
+include README.md
+include LICENSE
+include package.json

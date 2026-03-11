@@ -1,0 +1,532 @@
+{
+    "columns": ["gathering", "home", "resident", "visitor"],
+    "data": [
+        [0, 1, 2, 3],
+        [0, 1, 2, 4],
+        [5, 6, 7, 8],
+        [5, 6, 7, 9],
+        [10, 6, 7, 9],
+        [10, 6, 7, 8],
+        [11, 6, 7, 8],
+        [11, 6, 7, 9],
+        [12, 13, 14, 15],
+        [12, 13, 14, 15],
+        [16, 13, 14, 15],
+        [17, 13, 14, 15],
+        [18, 13, 14, 15],
+        [19, 13, 14, 15],
+        [20, 13, 14, 15],
+        [20, 13, 14, 15],
+        [21, 13, 14, 15],
+        [22, 13, 14, 15],
+        [23, 13, 14, 15],
+        [23, 13, 14, 15],
+        [24, 13, 14, 15],
+        [25, 13, 14, 15],
+        [26, 13, 14, 15],
+        [26, 13, 14, 15],
+        [27, 13, 14, 15],
+        [28, 13, 14, 15],
+        [28, 13, 14, 15],
+        [28, 13, 14, 29],
+        [28, 13, 14, 3],
+        [30, 13, 14, 15],
+        [31, 32, 33, 4],
+        [31, 32, 33, 34]
+    ],
+    "nodes": [
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:3520",
+            "size": 3,
+            "start": "2014-01-13 20:39:35",
+            "end": "2014-01-14 07:47:12",
+            "duration_hours": 11.13,
+            "_label": "Gathering"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:131",
+            "name": "Ingrid Barranco home",
+            "canonical": true,
+            "category": "Home",
+            "lat": 36.07817903,
+            "long": 24.87211199,
+            "_label": "Location"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:3",
+            "CurrentEmploymentType": "Executive",
+            "FirstName": "Ingrid",
+            "FullName": "Barranco, Ingrid",
+            "LastName": "Barranco",
+            "CurrentEmploymentTitle": "SVP/CFO",
+            "_label": "Person"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:23",
+            "CurrentEmploymentType": "Security",
+            "FirstName": "Minke",
+            "FullName": "Mies, Minke",
+            "LastName": "Mies",
+            "CurrentEmploymentTitle": "Perimeter Control",
+            "_label": "Person"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:20",
+            "CurrentEmploymentType": "Security",
+            "FirstName": "Hennie",
+            "FullName": "Osvaldo, Hennie",
+            "LastName": "Osvaldo",
+            "CurrentEmploymentTitle": "Perimeter Control",
+            "_label": "Person"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:3225",
+            "size": 2,
+            "start": "2014-01-14 11:08:07",
+            "end": "2014-01-14 13:32:07",
+            "duration_hours": 2.4,
+            "_label": "Gathering"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:119",
+            "name": "Chostus Hotel",
+            "canonical": true,
+            "category": "Lodging",
+            "long": 24.89516499,
+            "lat": 36.07062102,
+            "_label": "Location"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:30",
+            "CurrentEmploymentType": "Executive",
+            "FirstName": "Sten",
+            "FullName": "Sanjorge Jr., Sten",
+            "LastName": "Sanjorge Jr.",
+            "CurrentEmploymentTitle": "President/CEO",
+            "_label": "Person"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:32",
+            "CurrentEmploymentType": "Engineering",
+            "FirstName": "Brand",
+            "FullName": "Tempestad, Brand",
+            "LastName": "Tempestad",
+            "CurrentEmploymentTitle": "Drill Technician",
+            "_label": "Person"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:6",
+            "CurrentEmploymentType": "Engineering",
+            "FirstName": "Isande",
+            "FullName": "Borrasca, Isande",
+            "LastName": "Borrasca",
+            "CurrentEmploymentTitle": "Drill Technician",
+            "_label": "Person"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:3223",
+            "size": 2,
+            "start": "2014-01-08 11:09:07",
+            "end": "2014-01-08 13:21:07",
+            "duration_hours": 2.2,
+            "_label": "Gathering"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:3226",
+            "size": 2,
+            "start": "2014-01-17 11:22:07",
+            "end": "2014-01-17 14:01:43",
+            "duration_hours": 2.66,
+            "_label": "Gathering"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:3968",
+            "size": 3,
+            "start": "2014-01-06 17:23:34",
+            "end": "2014-01-06 20:00:59",
+            "duration_hours": 2.62,
+            "_label": "Gathering"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:120",
+            "name": "Orhan Strum home",
+            "canonical": true,
+            "category": "Home",
+            "lat": 36.07211399,
+            "long": 24.87458404,
+            "_label": "Location"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:31",
+            "CurrentEmploymentType": "Executive",
+            "FirstName": "Orhan",
+            "FullName": "Strum, Orhan",
+            "LastName": "Strum",
+            "CurrentEmploymentTitle": "SVP/COO",
+            "_label": "Person"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:27",
+            "CurrentEmploymentType": "Engineering",
+            "FirstName": "Elsa",
+            "FullName": "Orilla, Elsa",
+            "LastName": "Orilla",
+            "CurrentEmploymentTitle": "Drill Technician",
+            "_label": "Person"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:3970",
+            "size": 2,
+            "start": "2014-01-07 20:20:47",
+            "end": "2014-01-08 07:44:47",
+            "duration_hours": 11.4,
+            "_label": "Gathering"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:3977",
+            "size": 3,
+            "start": "2014-01-13 17:15:34",
+            "end": "2014-01-14 07:20:58",
+            "duration_hours": 14.09,
+            "_label": "Gathering"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:3974",
+            "size": 3,
+            "start": "2014-01-10 21:30:02",
+            "end": "2014-01-11 18:20:17",
+            "duration_hours": 20.84,
+            "_label": "Gathering"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:3975",
+            "size": 3,
+            "start": "2014-01-11 19:35:03",
+            "end": "2014-01-12 18:33:52",
+            "duration_hours": 22.98,
+            "_label": "Gathering"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:3981",
+            "size": 3,
+            "start": "2014-01-16 17:23:34",
+            "end": "2014-01-17 07:31:48",
+            "duration_hours": 14.14,
+            "_label": "Gathering"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:3969",
+            "size": 2,
+            "start": "2014-01-07 17:29:34",
+            "end": "2014-01-07 19:32:48",
+            "duration_hours": 2.05,
+            "_label": "Gathering"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:3972",
+            "size": 2,
+            "start": "2014-01-09 19:53:01",
+            "end": "2014-01-10 07:12:49",
+            "duration_hours": 11.33,
+            "_label": "Gathering"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:3982",
+            "size": 3,
+            "start": "2014-01-17 17:16:34",
+            "end": "2014-01-18 12:43:00",
+            "duration_hours": 19.44,
+            "_label": "Gathering"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:3973",
+            "size": 2,
+            "start": "2014-01-10 17:14:34",
+            "end": "2014-01-10 19:25:48",
+            "duration_hours": 2.19,
+            "_label": "Gathering"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:3985",
+            "size": 2,
+            "start": "2014-01-19 20:11:19",
+            "end": "2014-01-19 22:46:12",
+            "duration_hours": 2.58,
+            "_label": "Gathering"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:3980",
+            "size": 4,
+            "start": "2014-01-15 17:08:34",
+            "end": "2014-01-16 07:38:47",
+            "duration_hours": 14.5,
+            "_label": "Gathering"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:3976",
+            "size": 2,
+            "start": "2014-01-12 19:58:02",
+            "end": "2014-01-13 06:52:02",
+            "duration_hours": 10.9,
+            "_label": "Gathering"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:3967",
+            "size": 5,
+            "start": "2014-01-08 17:30:34",
+            "end": "2014-01-09 07:23:07",
+            "duration_hours": 13.88,
+            "_label": "Gathering"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:14",
+            "CurrentEmploymentType": "Security",
+            "FirstName": "Loreto",
+            "FullName": "Bodrogi, Loreto",
+            "LastName": "Bodrogi",
+            "CurrentEmploymentTitle": "Site Control",
+            "_label": "Person"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:3979",
+            "size": 2,
+            "start": "2014-01-14 17:53:48",
+            "end": "2014-01-15 07:39:49",
+            "duration_hours": 13.77,
+            "_label": "Gathering"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:4109",
+            "size": 3,
+            "start": "2014-01-10 22:27:19",
+            "end": "2014-01-11 13:51:55",
+            "duration_hours": 15.41,
+            "_label": "Gathering"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:127",
+            "name": "Willem Vasco-Pais home",
+            "canonical": true,
+            "category": "Home",
+            "lat": 36.07621995,
+            "long": 24.87466404,
+            "_label": "Location"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:34",
+            "CurrentEmploymentType": "Executive",
+            "FirstName": "Willem",
+            "FullName": "Vasco-Pais, Willem",
+            "LastName": "Vasco-Pais",
+            "CurrentEmploymentTitle": "Environmental Safety Advisor",
+            "_label": "Person"
+        },
+        {
+            "_id": "4:dfd48570-0bb2-47d1-a3a6-228467efe58c:15",
+            "CurrentEmploymentType": "Security",
+            "FirstName": "Isia",
+            "FullName": "Vann, Isia",
+            "LastName": "Vann",
+            "CurrentEmploymentTitle": "Perimeter Control",
+            "_label": "Person"
+        }
+    ],
+    "links": [
+        {
+            "source": 0,
+            "target": 1,
+            "_type": "occurred_at"
+        },
+        {
+            "source": 1,
+            "target": 13,
+            "_type": "is_near",
+            "kilometers": 0.7100543230083545
+        },
+        {
+            "source": 1,
+            "target": 32,
+            "_type": "is_near",
+            "kilometers": 0.3163184336658624
+        },
+        {
+            "source": 2,
+            "target": 1,
+            "_type": "resides_at"
+        },
+        {
+            "source": 5,
+            "target": 6,
+            "_type": "occurred_at"
+        },
+        {
+            "source": 7,
+            "target": 6,
+            "_type": "resides_at"
+        },
+        {
+            "source": 10,
+            "target": 6,
+            "_type": "occurred_at"
+        },
+        {
+            "source": 11,
+            "target": 6,
+            "_type": "occurred_at"
+        },
+        {
+            "source": 12,
+            "target": 13,
+            "_type": "occurred_at"
+        },
+        {
+            "source": 13,
+            "target": 32,
+            "_type": "is_near",
+            "kilometers": 0.45661853067288827
+        },
+        {
+            "source": 13,
+            "target": 1,
+            "_type": "is_near",
+            "kilometers": 0.7100543230083545
+        },
+        {
+            "source": 14,
+            "target": 13,
+            "_type": "resides_at"
+        },
+        {
+            "source": 15,
+            "target": 13,
+            "_type": "resides_at"
+        },
+        {
+            "source": 16,
+            "target": 13,
+            "_type": "occurred_at"
+        },
+        {
+            "source": 17,
+            "target": 13,
+            "_type": "occurred_at"
+        },
+        {
+            "source": 18,
+            "target": 13,
+            "_type": "occurred_at"
+        },
+        {
+            "source": 19,
+            "target": 13,
+            "_type": "occurred_at"
+        },
+        {
+            "source": 20,
+            "target": 13,
+            "_type": "occurred_at"
+        },
+        {
+            "source": 21,
+            "target": 13,
+            "_type": "occurred_at"
+        },
+        {
+            "source": 22,
+            "target": 13,
+            "_type": "occurred_at"
+        },
+        {
+            "source": 23,
+            "target": 13,
+            "_type": "occurred_at"
+        },
+        {
+            "source": 24,
+            "target": 13,
+            "_type": "occurred_at"
+        },
+        {
+            "source": 25,
+            "target": 13,
+            "_type": "occurred_at"
+        },
+        {
+            "source": 26,
+            "target": 13,
+            "_type": "occurred_at"
+        },
+        {
+            "source": 27,
+            "target": 13,
+            "_type": "occurred_at"
+        },
+        {
+            "source": 28,
+            "target": 13,
+            "_type": "occurred_at"
+        },
+        {
+            "source": 29,
+            "target": 4,
+            "_type": "is_friends_with"
+        },
+        {
+            "source": 29,
+            "target": 34,
+            "_type": "is_friends_with"
+        },
+        {
+            "source": 29,
+            "target": 3,
+            "_type": "is_friends_with"
+        },
+        {
+            "source": 30,
+            "target": 13,
+            "_type": "occurred_at"
+        },
+        {
+            "source": 31,
+            "target": 32,
+            "_type": "occurred_at"
+        },
+        {
+            "source": 32,
+            "target": 1,
+            "_type": "is_near",
+            "kilometers": 0.3163184336658624
+        },
+        {
+            "source": 32,
+            "target": 13,
+            "_type": "is_near",
+            "kilometers": 0.45661853067288827
+        },
+        {
+            "source": 33,
+            "target": 32,
+            "_type": "resides_at"
+        },
+        {
+            "source": 34,
+            "target": 4,
+            "_type": "is_friends_with"
+        },
+        {
+            "source": 34,
+            "target": 29,
+            "_type": "is_friends_with"
+        },
+        {
+            "source": 34,
+            "target": 3,
+            "_type": "is_friends_with"
+        }
+    ],
+    "num_entities": 35,
+    "optimal_node_order": [
+        34, 33, 31, 32, 4, 2, 0, 1, 3, 28, 13, 14, 15, 29, 23, 20, 12, 26, 27,
+        21, 16, 17, 18, 22, 24, 30, 25, 19, 5, 11, 8, 7, 6, 9, 10
+    ]
+}

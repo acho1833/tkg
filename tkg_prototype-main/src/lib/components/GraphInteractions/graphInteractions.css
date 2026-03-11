@@ -1,0 +1,38 @@
+:root {
+    --graph-interaction-button-dimension: 22px;
+}
+
+.graph-interactions {
+    position: relative;
+    height: 100%;
+}
+
+.pan-and-zoom[data-zoom-on-wheel] {
+    overflow: auto;
+}
+
+button.graph-interaction {
+    padding: 0;
+    font-size: 18px;
+    height: var(--graph-interaction-button-dimension);
+    width: var(--graph-interaction-button-dimension);
+    cursor: pointer;
+    border: 1px solid transparent;
+    background: none;
+    opacity: 0.4;
+}
+
+button.graph-interaction:hover {
+    opacity: 1;
+}
+
+button.graph-interaction:focus {
+    outline: none;
+}
+
+.hints {
+    font-size: 18px;
+    opacity: 0.4;
+    height: var(--graph-interaction-button-dimension);
+    width: var(--graph-interaction-button-dimension);
+}

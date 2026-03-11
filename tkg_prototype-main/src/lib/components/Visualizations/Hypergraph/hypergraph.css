@@ -1,0 +1,82 @@
+.hypergraph-component {
+    max-width: 95vw;
+}
+
+.hypergraph-component .graph-contents {
+    overflow: auto;
+}
+
+.hypergraph-storyline rect.background {
+    stroke-width: 1px;
+    stroke: black;
+    fill: white;
+}
+
+.hypergraph-storyline .nodes rect {
+    fill: lightgray;
+}
+
+.hypergraph-storyline .nodes.selected g:not(.selected) rect {
+    fill-opacity: 0.1;
+}
+
+.hypergraph-storyline .nodes .dummy rect {
+    fill: none;
+}
+
+.hypergraph-storyline .parents rect {
+    fill: none;
+    stroke: black;
+    stroke-dasharray: 3, 3;
+    cursor: pointer;
+}
+
+.hypergraph-storyline .force-boundary {
+    fill: none;
+    stroke: black;
+}
+
+.hypergraph-storyline .lines path {
+    fill: none;
+    stroke: black;
+}
+
+.hypergraph-storyline .lines circle.dummy {
+    fill: none !important;
+}
+
+.hypergraph-storyline .lines text {
+    font-size: 10px;
+    text-anchor: end;
+    alignment-baseline: middle;
+}
+
+.hypergraph-storyline .lines.selected g:not(.selected) path {
+    stroke-width: 1 !important;
+    stroke-opacity: 0.1;
+}
+
+.hypergraph-storyline .lines.selected g:not(.selected) circle,
+.hypergraph-storyline .lines.selected g:not(.selected) text {
+    fill-opacity: 0.1;
+}
+
+.hypergraph-storyline .lines g.selected path {
+    stroke-width: 3;
+}
+
+.hypergraph-storyline .date-granularity rect {
+    fill: rgb(241, 241, 241);
+    stroke: rgb(241, 241, 241);
+    stroke-width: 1px;
+    pointer-events: none;
+}
+
+.hypergraph-storyline .date-granularity .odd rect {
+    opacity: 0;
+}
+
+.hypergraph-storyline .date-granularity text {
+    font-size: 8px;
+    alignment-baseline: before-edge;
+}

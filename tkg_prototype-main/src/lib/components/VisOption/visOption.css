@@ -1,0 +1,8 @@
+.visualization-option {
+    display: flex;
+    gap: 10px;
+}
+
+.visualization-option .option-label {
+    width: 160px;
+}

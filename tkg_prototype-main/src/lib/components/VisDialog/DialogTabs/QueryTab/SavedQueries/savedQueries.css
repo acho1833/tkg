@@ -1,0 +1,8 @@
+.saved-queries-menu,
+.saved-queries-menu .feature-dropdown-submenu {
+    width: 300px;
+}
+
+.saved-queries-menu .bp5-text-overflow-ellipsis {
+    white-space: normal;
+}

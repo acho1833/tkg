@@ -1,0 +1,76 @@
+.vis-dialog.bp5-dialog {
+    width: 700px;
+}
+
+.vis-dialog .bp5-dialog-header {
+    background-color: var(--modal-header-background);
+    text-align: center;
+}
+
+.vis-dialog .bp5-dialog-header .bp5-heading {
+    font-weight: normal;
+}
+
+.vis-dialog-body {
+    min-height: 543px;
+}
+
+.vis-dialog-body,
+.vis-dialog-footer {
+    padding: 20px;
+    background-color: var(--modal-background);
+}
+
+.vis-dialog-body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.vis-dialog-body .query-name {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.vis-dialog-body .query-header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.vis-dialog-body .query-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.vis-dialog-body .bp5-drawer-body {
+    padding: 20px;
+}
+
+.vis-dialog-body .query-input {
+    width: 100%;
+    min-height: 150px;
+}
+
+.vis-dialog-body .bp5-tab-indicator-wrapper:focus,
+.vis-dialog-body .bp5-tab:focus {
+    outline: none;
+}
+
+.vis-dialog-footer .footer-actions {
+    width: 100%;
+    display: flex;
+    justify-content: end;
+}
+
+.vis-dialog-footer .footer-actions,
+.vis-dialog .bp5-tab-list,
+.vis-dialog-tab {
+    padding: 0 4px;
+}
+
+.vis-dialog-tab:focus {
+    outline: none;
+}

@@ -1,0 +1,28 @@
+.tkg-tab {
+    padding: 0 0 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.tkg-tab:focus {
+    outline: none;
+}
+
+.tkg-tab .buttons {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.tkg-tab .top-section {
+    display: flex;
+    justify-content: space-between;
+    padding-right: 20px;
+}
+
+.tab-name .edit-name {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+}

@@ -1,0 +1,110 @@
+.visualizations-tab,
+.visualization-configuration,
+.temporal-options,
+.tab-section,
+.vis-config {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.visualizations-tab {
+    max-height: 70vh;
+    overflow: auto;
+}
+
+.no-data-message {
+    padding: 20px;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section-header .buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.visualization-configuration,
+.temporal-granularity-select {
+    margin-left: 20px;
+}
+
+.feature-dropdown-popover ul {
+    overflow: auto;
+    max-height: 45vh;
+}
+
+.feature-dropdown-submenu .graph-type-option {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4px;
+}
+
+.feature-dropdown-submenu .graph-type-description {
+    width: 310px;
+    min-height: 100px;
+    white-space: normal;
+}
+
+.feature-dropdown-submenu .graph-type-thumbnail {
+    height: 100px;
+    width: 100px;
+}
+.feature-dropdown-submenu .graph-type-thumbnail img {
+    height: 100px;
+    width: 100px;
+}
+
+.feature-dropdown-submenu .graph-type-thumbnail.not-available {
+    background-color: rgb(15, 15, 84);
+    color: white;
+}
+
+.feature-select {
+    display: flex;
+    gap: 2px;
+}
+
+.aggregation-options {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.aggregation-radio.bp5-control,
+.barmode-radio.bp5-control,
+.linestyle-radio.bp5-control {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    position: relative;
+}
+
+.aggregation-radio .aggregation-label {
+    width: 80px;
+}
+
+.barmode-radio .barmode-label {
+    width: 80px;
+}
+
+.linestyle-radio .linestyle-label {
+    width: 110px;
+}
+
+.aggregation-radio .aggregation-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    position: absolute;
+    left: 120px;
+    width: 120px;
+}

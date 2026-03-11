@@ -1,0 +1,11 @@
+.tab-header {
+    padding: 0 8px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.tab-header .actions {
+    display: flex;
+    align-items: center;
+}

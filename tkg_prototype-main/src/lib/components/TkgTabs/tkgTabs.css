@@ -1,0 +1,55 @@
+.tkg-tabs {
+    width: calc(100% - 20px);
+    height: calc(100vh - 90px);
+    background: white;
+    margin: 10px;
+    border-radius: 0px 10px 10px 10px;
+    position: relative;
+}
+
+.tkg-tabs .bp5-tab-panel {
+    height: calc(100% - 80px);
+    width: 100%;
+}
+
+.tkg-tabs .bp5-tabs,
+.tkg-tabs .tkg-tab {
+    height: 100%;
+    width: 100%;
+}
+
+.tkg-tabs .new-tab-button {
+    height: 46px;
+    width: 46px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #bdbdbd;
+}
+
+.tkg-tabs .bp5-tab-list {
+    background: var(--background-gray);
+    column-gap: unset;
+}
+
+.tkg-tabs .bp5-tab:focus {
+    outline: none;
+}
+
+.tkg-tabs .bp5-tab-indicator-wrapper ~ .bp5-tab {
+    border-right: 2px solid gray;
+    border-top: 1px solid gray;
+    border-radius: 5px 5px 0px 0px;
+}
+
+.tkg-tabs .bp5-tab-indicator-wrapper ~ .bp5-tab[aria-selected='true'] {
+    background-color: white !important;
+}
+
+.tkg-tabs .bp5-tab:not([aria-selected='true']) {
+    background: #bdbdbd !important;
+}
+
+.tkg-tabs .bp5-tab-list > *:not(:last-child) {
+    margin-right: 0px;
+}
