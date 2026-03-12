@@ -30,6 +30,22 @@ When debugging the code, you may need to install or rebuild the Node environment
 -   Start the app: `python -m tkg_dash_prototype`
 -   Open in browser: `http://127.0.0.1:8051/`
 
+## After a Reboot
+
+If the machine has been restarted, run these two commands from the `tkg_prototype-main` directory to get everything back up:
+
+```bash
+# 1. Restart the Neo4j database container (data is preserved in the Docker volume)
+docker start neo4j-tkg
+
+# 2. Start the app
+python -m tkg_dash_prototype
+```
+
+Then open the app in your browser at `http://127.0.0.1:8051/`
+
+---
+
 ## Neo4j
 
 The app must interface with a Neo4j database.
